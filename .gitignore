@@ -1,0 +1,14 @@
+node_modules
+dist
+out
+.DS_Store
+.eslintcache
+*.log*
+
+# 解释器与工具脚本体积大 / 属于本机环境，不入库
+/interpreter/python/
+/interpreter/java/
+/tools/
+
+# 构建时由 build/beforePack.cjs 生成的安装载荷
+/build/payload/

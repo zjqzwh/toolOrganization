@@ -1,0 +1,61 @@
+appId: com.electron.app
+productName: tool
+# 构建前把 tools / interpreter 复制到 build/payload（供 NSIS 按需解压，见 build/beforePack.cjs）
+beforePack: build/beforePack.cjs
+# 打包后把 exe 版本资源的语言改成简体中文（见 build/afterPack.cjs）
+afterPack: build/afterPack.cjs
+directories:
+  buildResources: build
+files:
+  - '!**/.vscode/*'
+  - '!src/*'
+  - '!electron.vite.config.{js,ts,mjs,cjs}'
+  - '!{.eslintcache,eslint.config.mjs,.prettierignore,.prettierrc.yaml,dev-app-update.yml,CHANGELOG.md,README.md}'
+  - '!{.env,.env.*,.npmrc,pnpm-lock.yaml}'
+  - '!tools/**'
+  - '!interpreter/**'
+  - '!build/**'
+# tools / interpreter 不再进 app 主载荷：由 build/beforePack.cjs 压成 build/payload/*.7z，
+# 安装器按「安装方式」用 File + Nsis7z 按需解压（见 build/installer.nsh）。
+asarUnpack:
+  - resources/**
+win:
+  executableName: tool
+nsis:
+  artifactName: ${name}-${version}-setup.${ext}
+  shortcutName: ${productName}
+  uninstallDisplayName: ${productName}
+  createDesktopShortcut: always
+  # 需要「选择安装方式」页，因此不能是一键安装
+  oneClick: false
+  # 安装器界面只用简体中文：只编译 SimpChinese，并把默认语言（也决定 setup.exe 版本资源的语言）设为 2052
+  installerLanguages:
+    - zh_CN
+  language: '2052'
+  # 自定义安装脚本：安装方式选择 + 更新时保留 resources\tools / resources\interpreter（见 build/installer.nsh）
+  include: build/installer.nsh
+mac:
+  entitlementsInherit: build/entitlements.mac.plist
+  extendInfo:
+    - NSCameraUsageDescription: Application requests access to the device's camera.
+    - NSMicrophoneUsageDescription: Application requests access to the device's microphone.
+    - NSDocumentsFolderUsageDescription: Application requests access to the user's Documents folder.
+    - NSDownloadsFolderUsageDescription: Application requests access to the user's Downloads folder.
+  notarize: false
+dmg:
+  artifactName: ${name}-${version}.${ext}
+linux:
+  target:
+    - AppImage
+    - snap
+    - deb
+  maintainer: electronjs.org
+  category: Utility
+appImage:
+  artifactName: ${name}-${version}.${ext}
+npmRebuild: false
+publish:
+  provider: generic
+  url: https://example.com/auto-updates
+electronDownload:
+  mirror: https://npmmirror.com/mirrors/electron/

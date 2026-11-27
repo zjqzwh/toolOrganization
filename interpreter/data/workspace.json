@@ -1,0 +1,963 @@
+{
+  "version": 13,
+  "selectedId": "c940ef55-343d-4cb5-abcc-0093cf192da3",
+  "root": {
+    "id": "root",
+    "name": "我的工具",
+    "type": "folder",
+    "expanded": true,
+    "children": [
+      {
+        "id": "node-500b8846-c86e-4929-b3d6-546789ee6b91",
+        "name": "信息收集",
+        "type": "folder",
+        "expanded": true,
+        "children": [
+          {
+            "id": "d5eab7f7-2149-46cd-8762-9d14c925ad3f",
+            "name": "企业查询",
+            "type": "folder",
+            "expanded": true,
+            "children": [
+              {
+                "id": "8972cdd6-5e7b-47d7-a992-5121abbbe088",
+                "name": "爱企查",
+                "type": "tool",
+                "kind": "web",
+                "description": "爱企查",
+                "updatedAt": "2026-12-07T02:40:14.585Z",
+                "url": "https://aiqicha.baidu.com/",
+                "useTemplates": true,
+                "templates": [
+                  {
+                    "id": "template-779f1230-6f81-418a-b376-a01afcdce4e9",
+                    "name": "查询企业",
+                    "rows": [
+                      {
+                        "name": "路由",
+                        "key": "",
+                        "value": "s",
+                        "type": "path",
+                        "join": "space",
+                        "customize": false
+                      },
+                      {
+                        "name": "企业名称",
+                        "key": "q",
+                        "value": "",
+                        "type": "query",
+                        "join": "space",
+                        "customize": true
+                      },
+                      {
+                        "name": "t",
+                        "key": "t",
+                        "value": "0",
+                        "type": "query",
+                        "join": "space",
+                        "customize": false
+                      }
+                    ]
+                  }
+                ],
+                "defaultTemplateId": "template-779f1230-6f81-418a-b376-a01afcdce4e9"
+              },
+              {
+                "id": "ed641bb7-ee8d-4a17-86be-8c006366d671",
+                "name": "企查查",
+                "type": "tool",
+                "kind": "web",
+                "description": "企业查询",
+                "updatedAt": "2026-12-01T02:02:00.624Z",
+                "url": "https://www.qcc.com/",
+                "useTemplates": false,
+                "templates": [],
+                "defaultTemplateId": ""
+              },
+              {
+                "id": "9dd74bdc-296a-4743-bdef-29e9d91bd3e6",
+                "name": "天眼查",
+                "type": "tool",
+                "kind": "web",
+                "description": "天眼查",
+                "updatedAt": "2026-12-01T02:03:23.918Z",
+                "url": "https://www.tianyancha.com/",
+                "useTemplates": false,
+                "templates": [],
+                "defaultTemplateId": ""
+              },
+              {
+                "id": "2b5fee6a-db70-406e-925e-323d7ed2f2dc",
+                "name": "企信宝",
+                "type": "tool",
+                "kind": "web",
+                "description": "企信宝",
+                "updatedAt": "2026-12-01T02:08:12.707Z",
+                "url": "https://www.qixin.com/",
+                "useTemplates": false,
+                "templates": [],
+                "defaultTemplateId": ""
+              }
+            ]
+          },
+          {
+            "id": "a9f8bf0c-79bb-4bd6-a4c8-547f6c577e78",
+            "name": "备案查询",
+            "type": "folder",
+            "expanded": true,
+            "children": [
+              {
+                "id": "69e0686f-a9e2-495e-ab16-985e310e4da6",
+                "name": "工信部备案查询",
+                "type": "tool",
+                "kind": "web",
+                "description": "ICP/IP地址/域名信息备案管理系统",
+                "updatedAt": "2026-12-01T08:39:57.445Z",
+                "url": "https://beian.miit.gov.cn/#/Integrated/index",
+                "useTemplates": false,
+                "templates": [],
+                "defaultTemplateId": ""
+              }
+            ]
+          },
+          {
+            "id": "bde132f7-9fcf-490c-8b7f-d09499ab5a22",
+            "name": "whois查询",
+            "type": "folder",
+            "expanded": true,
+            "children": [
+              {
+                "id": "0f3925c8-8a33-4928-85f0-1550142c03e1",
+                "name": "rdap.org",
+                "type": "tool",
+                "kind": "web",
+                "description": "rdap.org",
+                "updatedAt": "2026-12-01T08:42:52.260Z",
+                "url": "https://client.rdap.org/",
+                "useTemplates": false,
+                "templates": [],
+                "defaultTemplateId": ""
+              },
+              {
+                "id": "b961d51c-b684-41a2-9462-13002db22583",
+                "name": "站长之家",
+                "type": "tool",
+                "kind": "web",
+                "description": "站长之家whois",
+                "updatedAt": "2026-12-02T01:12:27.139Z",
+                "url": "https://whois.chinaz.com/",
+                "useTemplates": true,
+                "templates": [
+                  {
+                    "id": "template-b1130b0d-ab9f-4ba4-8ab6-2d3c96662133",
+                    "name": "查域名",
+                    "rows": [
+                      {
+                        "name": "域名",
+                        "key": "",
+                        "value": "",
+                        "type": "path",
+                        "join": "space",
+                        "customize": true
+                      }
+                    ]
+                  }
+                ],
+                "defaultTemplateId": "template-b1130b0d-ab9f-4ba4-8ab6-2d3c96662133"
+              },
+              {
+                "id": "79514ed3-90c7-40ab-82c0-1f64fdf09ce6",
+                "name": "腾讯云",
+                "type": "tool",
+                "kind": "web",
+                "description": "腾讯云whois",
+                "updatedAt": "2026-12-01T08:57:28.410Z",
+                "url": "https://whois.cloud.tencent.com/",
+                "useTemplates": false,
+                "templates": [],
+                "defaultTemplateId": ""
+              },
+              {
+                "id": "2348751a-3340-4b25-b6de-ed7974ce8dd7",
+                "name": "阿里云",
+                "type": "tool",
+                "kind": "web",
+                "description": "阿里云whois",
+                "updatedAt": "2026-12-01T08:57:54.683Z",
+                "url": "https://whois.aliyun.com/",
+                "useTemplates": false,
+                "templates": [],
+                "defaultTemplateId": ""
+              }
+            ]
+          },
+          {
+            "id": "c618e4bd-6712-48df-805a-23a866d387ac",
+            "name": "DNS查询",
+            "type": "folder",
+            "expanded": true,
+            "children": [
+              {
+                "id": "ef84957e-e4c9-4283-98b2-717ba18541c9",
+                "name": "站长之家",
+                "type": "tool",
+                "kind": "web",
+                "description": "站长之家DNS查询",
+                "updatedAt": "2026-12-01T08:58:54.081Z",
+                "url": "https://tool.chinaz.com/dns/",
+                "useTemplates": false,
+                "templates": [],
+                "defaultTemplateId": ""
+              },
+              {
+                "id": "7cb8a1e6-ebc1-48f2-b91d-3aac6c26afea",
+                "name": "crt.sh",
+                "type": "tool",
+                "kind": "web",
+                "description": "crt.sh",
+                "updatedAt": "2026-12-01T08:59:28.993Z",
+                "url": "https://crt.sh/",
+                "useTemplates": false,
+                "templates": [],
+                "defaultTemplateId": ""
+              },
+              {
+                "id": "3aa44bb6-64bd-464a-90c8-f553bf13d703",
+                "name": "viewdns",
+                "type": "tool",
+                "kind": "web",
+                "description": "viewdns",
+                "updatedAt": "2026-12-01T09:00:30.784Z",
+                "url": "https://viewdns.info/",
+                "useTemplates": false,
+                "templates": [],
+                "defaultTemplateId": ""
+              }
+            ]
+          },
+          {
+            "id": "81beb72a-f066-4cd8-aeb4-c901a1918139",
+            "name": "火狐浏览器",
+            "type": "tool",
+            "kind": "shortcut",
+            "description": "Firefox 52.0.2 渗透便携版",
+            "updatedAt": "2026-12-01T10:51:41.335Z",
+            "args": "",
+            "script": "info/Firefox/Firefox/firefox/firefox.exe"
+          }
+        ]
+      },
+      {
+        "id": "1a3d0496-7391-4581-a4fb-6ba265d762fc",
+        "name": "sql注入",
+        "type": "folder",
+        "expanded": true,
+        "children": [
+          {
+            "id": "100da74e-f364-4988-b11d-2949bc91a84c",
+            "name": "sqlmap",
+            "type": "tool",
+            "kind": "python",
+            "description": "",
+            "updatedAt": "2026-12-01T12:11:44.702Z",
+            "script": "vul/sqlmap/sqlmap.py",
+            "python": "python3",
+            "args": "",
+            "useTemplates": true,
+            "templates": [
+              {
+                "id": "template-ea4462f1-d013-4058-8b57-23dcef1aa7a8",
+                "name": "查询库",
+                "rows": [
+                  {
+                    "name": "地址",
+                    "key": "-u",
+                    "value": "http://localhost:277/Less-1/?id=1",
+                    "type": "query",
+                    "join": "space",
+                    "customize": true
+                  },
+                  {
+                    "name": "自动确定",
+                    "key": "-batch",
+                    "value": "",
+                    "type": "query",
+                    "join": "space",
+                    "customize": false
+                  },
+                  {
+                    "name": "查询库",
+                    "key": "--dbs",
+                    "value": "",
+                    "type": "query",
+                    "join": "space",
+                    "customize": false
+                  },
+                  {
+                    "name": "输出目录",
+                    "key": "--output-dir",
+                    "value": "out",
+                    "type": "query",
+                    "join": "equals",
+                    "customize": false
+                  }
+                ]
+              },
+              {
+                "id": "template-sqlmap-tables",
+                "name": "指定库查表",
+                "rows": [
+                  {
+                    "name": "地址",
+                    "key": "-u",
+                    "value": "http://localhost:277/Less-1/?id=1",
+                    "type": "query",
+                    "join": "space",
+                    "customize": true
+                  },
+                  {
+                    "name": "自动确定",
+                    "key": "-batch",
+                    "value": "",
+                    "type": "query",
+                    "join": "space",
+                    "customize": false
+                  },
+                  {
+                    "name": "数据库",
+                    "key": "-D",
+                    "value": "",
+                    "type": "query",
+                    "join": "space",
+                    "customize": true
+                  },
+                  {
+                    "name": "列出表",
+                    "key": "--tables",
+                    "value": "",
+                    "type": "query",
+                    "join": "space",
+                    "customize": false
+                  },
+                  {
+                    "name": "输出目录",
+                    "key": "--output-dir",
+                    "value": "out",
+                    "type": "query",
+                    "join": "equals",
+                    "customize": false
+                  }
+                ]
+              },
+              {
+                "id": "template-sqlmap-dump",
+                "name": "指定库表查数据",
+                "rows": [
+                  {
+                    "name": "地址",
+                    "key": "-u",
+                    "value": "http://localhost:277/Less-1/?id=1",
+                    "type": "query",
+                    "join": "space",
+                    "customize": true
+                  },
+                  {
+                    "name": "自动确定",
+                    "key": "-batch",
+                    "value": "",
+                    "type": "query",
+                    "join": "space",
+                    "customize": false
+                  },
+                  {
+                    "name": "数据库",
+                    "key": "-D",
+                    "value": "",
+                    "type": "query",
+                    "join": "space",
+                    "customize": true
+                  },
+                  {
+                    "name": "表",
+                    "key": "-T",
+                    "value": "",
+                    "type": "query",
+                    "join": "space",
+                    "customize": true
+                  },
+                  {
+                    "name": "导出数据",
+                    "key": "--dump",
+                    "value": "",
+                    "type": "query",
+                    "join": "space",
+                    "customize": false
+                  },
+                  {
+                    "name": "输出目录",
+                    "key": "--output-dir",
+                    "value": "out",
+                    "type": "query",
+                    "join": "equals",
+                    "customize": false
+                  }
+                ]
+              }
+            ],
+            "defaultTemplateId": "template-ea4462f1-d013-4058-8b57-23dcef1aa7a8"
+          }
+        ]
+      },
+      {
+        "id": "d7415bf4-6926-435c-8a20-a9519db286d1",
+        "name": "漏洞扫描/利用工具",
+        "type": "folder",
+        "expanded": true,
+        "children": [
+          {
+            "id": "535b70e1-0a98-4a6c-8da8-cac3af19eb2c",
+            "name": "App",
+            "type": "folder",
+            "expanded": true,
+            "children": [
+              {
+                "id": "5f26b697-7f6f-4c9d-9ae3-cf7f0353d560",
+                "name": "appmsg",
+                "type": "tool",
+                "kind": "java",
+                "description": "AppMessenger",
+                "updatedAt": "2026-12-01T11:22:07.492Z",
+                "args": "-jar",
+                "script": "scan/appmsg.jar",
+                "java": "Java_11_win"
+              },
+              {
+                "id": "7ffc79ec-58d1-445f-9514-e2ede67e3d1d",
+                "name": "AppInfoScanner",
+                "type": "tool",
+                "kind": "python",
+                "description": "一款适用于以HW行动/红队/渗透测试团队为场景的移动端(Android、iOS、WEB、H5、静态网站)信息收集扫描工具，可以帮助渗透测试工程师、攻击队成员、红队成员快速收集到移动端或者静态WEB站点中关键的资产信息并提供基本的信息输出,如",
+                "updatedAt": "2026-12-01T11:30:17.623Z",
+                "args": "",
+                "script": "scan/AppInfoScanner/app.py",
+                "python": "python3",
+                "useTemplates": true,
+                "templates": [
+                  {
+                    "id": "template-699f4e2d-9c43-457e-8dc1-ca518ffb3fb3",
+                    "name": "查询安卓app",
+                    "rows": [
+                      {
+                        "name": "android",
+                        "key": "android",
+                        "value": "",
+                        "type": "query",
+                        "join": "space",
+                        "customize": false
+                      },
+                      {
+                        "name": "app路径",
+                        "key": "-i",
+                        "value": "",
+                        "type": "query",
+                        "join": "space",
+                        "customize": true
+                      }
+                    ]
+                  }
+                ],
+                "defaultTemplateId": "template-699f4e2d-9c43-457e-8dc1-ca518ffb3fb3"
+              },
+              {
+                "id": "9eaabe38-c266-43a9-98e8-9e2e296511c6",
+                "name": "jadx",
+                "type": "tool",
+                "kind": "shortcut",
+                "description": "App反编译工具",
+                "updatedAt": "2026-12-01T11:44:21.743Z",
+                "args": "",
+                "script": "scan/jadx/jadx-gui-1.5.6.exe"
+              },
+              {
+                "id": "d0be799e-81fc-454f-ae94-6661c36dfc97",
+                "name": "APKLeaks",
+                "type": "tool",
+                "kind": "python",
+                "description": "扫描 APK 文件中的 URI、端点（endpoints）和敏感信息/秘密（secrets）",
+                "updatedAt": "2026-12-07T09:43:14.206Z",
+                "args": "",
+                "script": "scan/apkleaks-2.6.3/apkleaks.py",
+                "python": "python3",
+                "useTemplates": false,
+                "templates": [],
+                "defaultTemplateId": ""
+              },
+              {
+                "id": "3a94f086-d63e-4ae5-9716-5d7f2f6b912b",
+                "name": "APKDeepLens",
+                "type": "tool",
+                "kind": "python",
+                "description": "基于 Python 的 Android APK 安全漏洞扫描工具",
+                "updatedAt": "2026-12-07T09:47:38.834Z",
+                "args": "",
+                "script": "scan/APKDeepLens-main/report_gen.py",
+                "python": "python3",
+                "useTemplates": false,
+                "templates": [],
+                "defaultTemplateId": ""
+              }
+            ]
+          },
+          {
+            "id": "f7e63d3d-44c1-40c3-922c-d1d66c91f2c8",
+            "name": "java",
+            "type": "folder",
+            "expanded": true,
+            "children": [
+              {
+                "id": "83c2e683-f366-47a9-ba10-d5130c3a9b70",
+                "name": "JNDIExploit",
+                "type": "tool",
+                "kind": "java",
+                "description": "用于 JNDI 注入漏洞利用与验证 的 Java 攻击辅助工具",
+                "updatedAt": "2026-12-01T11:53:33.169Z",
+                "args": "-jar",
+                "script": "vul/JNDIExploit/JNDIExploit-1.3-SNAPSHOT.jar",
+                "java": "Java_8_win",
+                "useTemplates": true,
+                "templates": [
+                  {
+                    "id": "template-5edb8764-2b87-45e1-9176-984eb3ad3c88",
+                    "name": "default",
+                    "rows": [
+                      {
+                        "name": "地址",
+                        "key": "-i",
+                        "value": "127.0.0.1",
+                        "type": "query",
+                        "join": "space",
+                        "customize": true
+                      }
+                    ]
+                  }
+                ],
+                "defaultTemplateId": "template-5edb8764-2b87-45e1-9176-984eb3ad3c88"
+              },
+              {
+                "id": "e29ee357-d701-4efe-8630-f032de1f8ba5",
+                "name": "JsonExp",
+                "type": "tool",
+                "kind": "command",
+                "description": "fastjson漏洞批量检测工具",
+                "updatedAt": "2026-12-01T12:27:26.324Z",
+                "args": "",
+                "script": "vul/JsonExp/JsonExp.exe",
+                "useTemplates": true,
+                "templates": [
+                  {
+                    "id": "template-435057a2-8c57-48fc-b15a-8fbaae8bc18c",
+                    "name": "扫描URL",
+                    "rows": [
+                      {
+                        "name": "目标URL",
+                        "key": "-u",
+                        "value": "http://127.0.0.1",
+                        "type": "query",
+                        "join": "space",
+                        "customize": true
+                      },
+                      {
+                        "name": "ldap地址",
+                        "key": "-l",
+                        "value": "127.0.0.1",
+                        "type": "query",
+                        "join": "space",
+                        "customize": true
+                      }
+                    ]
+                  }
+                ],
+                "defaultTemplateId": "template-435057a2-8c57-48fc-b15a-8fbaae8bc18c"
+              },
+              {
+                "id": "b1b53e3a-8560-4174-92b1-3680e6f962c3",
+                "name": "JDumpSpider",
+                "type": "tool",
+                "kind": "java",
+                "description": "heapdump 分析工具",
+                "updatedAt": "2026-12-01T13:23:07.026Z",
+                "args": "-jar",
+                "script": "vul/JDumpSpiderGUI-1.0-SNAPSHOT-full.jar",
+                "useTemplates": true,
+                "templates": [
+                  {
+                    "id": "template-c8810f32-99b0-46e9-b280-ace5a7f6c272",
+                    "name": "default",
+                    "rows": [
+                      {
+                        "name": "gui",
+                        "key": "--gui",
+                        "value": "",
+                        "type": "query",
+                        "join": "space",
+                        "customize": false
+                      }
+                    ]
+                  }
+                ],
+                "defaultTemplateId": "template-c8810f32-99b0-46e9-b280-ace5a7f6c272",
+                "java": "Java_8_win"
+              },
+              {
+                "id": "ae3436e2-8ee9-4e14-bd73-8674cb7d763d",
+                "name": "Pyke-Shiro",
+                "type": "tool",
+                "kind": "java",
+                "description": "Shiro漏洞利用工具",
+                "updatedAt": "2026-12-03T06:26:51.754Z",
+                "args": "-jar",
+                "script": "vul/shiro/shiro_attack2/Pyke-Shiro_0.3.jar",
+                "java": "Java_8_win",
+                "useTemplates": false,
+                "templates": [],
+                "defaultTemplateId": ""
+              },
+              {
+                "id": "0ead63ba-6841-407f-b4a0-5013ff3737a5",
+                "name": "nacos-exploit",
+                "type": "tool",
+                "kind": "java",
+                "description": "nacos 利用工具",
+                "updatedAt": "2026-12-02T14:06:25.359Z",
+                "args": "-jar",
+                "script": "vul/nacos-exploit-3.0.5-jar-with-dependencies.jar",
+                "java": "Java_8_win",
+                "useTemplates": false,
+                "templates": [],
+                "defaultTemplateId": ""
+              },
+              {
+                "id": "a9ae92a3-8dc5-4b19-8fbb-45f0c9c8fe7a",
+                "name": "XXL-JOB",
+                "type": "tool",
+                "kind": "java",
+                "description": "XXL-JOB综合利用工具",
+                "updatedAt": "2026-12-02T14:08:17.383Z",
+                "args": "-jar",
+                "script": "vul/XXL-JOB.jar",
+                "useTemplates": false,
+                "templates": [],
+                "defaultTemplateId": "",
+                "java": "Java_8_win"
+              }
+            ]
+          },
+          {
+            "id": "e4773525-fd3b-4109-b254-64470c0d79e2",
+            "name": "PHP",
+            "type": "folder",
+            "expanded": true,
+            "children": [
+              {
+                "id": "eb27d738-8dcf-4298-971a-a12617570469",
+                "name": "ThinkphpGUI",
+                "type": "tool",
+                "kind": "java",
+                "description": "Thinkphp漏洞利用工具",
+                "updatedAt": "2026-12-02T04:36:31.816Z",
+                "args": "-jar",
+                "script": "vul/ThinkphpGUI.jar",
+                "java": "Java_8_win",
+                "useTemplates": false,
+                "templates": [],
+                "defaultTemplateId": ""
+              }
+            ]
+          },
+          {
+            "id": "35dc808b-f5e2-42d0-99f9-78d3b02cd17b",
+            "name": "目录泄露",
+            "type": "folder",
+            "expanded": true,
+            "children": [
+              {
+                "id": "5258e479-5479-4487-a031-53bd0d5e84b4",
+                "name": "GitHack",
+                "type": "tool",
+                "kind": "python",
+                "description": "git目录拉取",
+                "updatedAt": "2026-12-01T13:58:06.654Z",
+                "args": "",
+                "script": "scan/GitHack/GitHack.py",
+                "python": "Python2",
+                "useTemplates": true,
+                "templates": [
+                  {
+                    "id": "template-3e5a8991-16ca-4373-ab37-53e89d341c4b",
+                    "name": "default",
+                    "rows": [
+                      {
+                        "name": "url",
+                        "key": "",
+                        "value": "",
+                        "type": "query",
+                        "join": "space",
+                        "customize": true
+                      }
+                    ]
+                  }
+                ],
+                "defaultTemplateId": "template-3e5a8991-16ca-4373-ab37-53e89d341c4b"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "e272d150-05ea-4d0a-9e8a-1372a28b4baa",
+        "name": "webshell",
+        "type": "folder",
+        "expanded": true,
+        "children": [
+          {
+            "id": "13446080-e97b-4fae-8d7a-2dc9a69c74a9",
+            "name": "中国蚁剑",
+            "type": "tool",
+            "kind": "shortcut",
+            "description": "开源的跨平台 WebShell 管理工具",
+            "updatedAt": "2026-12-01T11:02:11.425Z",
+            "args": "",
+            "script": "webs/AntSword/AntSword-Loader-v4.0.3-win32-x64/AntSword.exe"
+          },
+          {
+            "id": "2ed3a51c-73ef-4fee-8f9c-e6899b68852d",
+            "name": "冰蝎4",
+            "type": "tool",
+            "kind": "java",
+            "description": "基于Java 开发的动态加密通信流量的新型Webshell客户端",
+            "updatedAt": "2026-12-02T14:10:22.420Z",
+            "args": "-jar",
+            "script": "webs/Behinder4/Behinder.jar",
+            "useTemplates": false,
+            "templates": [],
+            "defaultTemplateId": "",
+            "java": "Java_11_win"
+          },
+          {
+            "id": "def951b9-9f27-4136-9ece-9957d2eeb5ea",
+            "name": "哥斯拉",
+            "type": "tool",
+            "kind": "java",
+            "description": "一款由Java开发的Webshell管理工具，主要用于渗透测试和服务器管理，支持多种脚本类型并具备流量加密功能。",
+            "updatedAt": "2026-12-07T10:46:52.576Z",
+            "args": "-jar",
+            "script": "webs/Godzilla/godzilla.jar",
+            "java": "Java_8_win",
+            "useTemplates": false,
+            "templates": [],
+            "defaultTemplateId": ""
+          },
+          {
+            "id": "aed2cd0c-a337-42b9-a1e0-82d554de96e6",
+            "name": "哥斯拉特战版",
+            "type": "tool",
+            "kind": "java",
+            "description": "一款由Java开发的Webshell管理工具，主要用于渗透测试和服务器管理，支持多种脚本类型并具备流量加密功能。",
+            "updatedAt": "2026-12-07T10:46:57.537Z",
+            "args": "-jar",
+            "script": "webs/Godzilla/tz/哥斯拉特战版.jar",
+            "useTemplates": false,
+            "templates": [],
+            "defaultTemplateId": "",
+            "java": "Java_8_win"
+          }
+        ]
+      },
+      {
+        "id": "27983026-04e8-40c3-bd42-72b079ed580b",
+        "name": "综合工具",
+        "type": "folder",
+        "expanded": true,
+        "children": [
+          {
+            "id": "90265b6e-7763-4eba-b597-3677298aa2dd",
+            "name": "无影",
+            "type": "tool",
+            "kind": "shortcut",
+            "description": "一款综合性网络安全检测和运维工具，旨在快速资产发现、识别、检测，构建基础资产信息库，协助甲方安全团队或者安全运维人员有效侦察和检索资产，发现存在的薄弱点和攻击面。",
+            "updatedAt": "2026-12-01T11:06:59.013Z",
+            "args": "",
+            "script": "vul/tscanplus/TscanPlus_Win_Amd64.exe"
+          }
+        ]
+      },
+      {
+        "id": "2ac8f37a-e8cd-4759-97df-4118474b48e1",
+        "name": "其他工具",
+        "type": "folder",
+        "expanded": true,
+        "children": [
+          {
+            "id": "7b13be3e-13d4-44d6-97c0-c1869be3c0a1",
+            "name": "010Editor",
+            "type": "tool",
+            "kind": "shortcut",
+            "description": "16进制查看器",
+            "updatedAt": "2026-12-01T11:37:56.211Z",
+            "args": "",
+            "script": "010Editor/010Editor.exe"
+          },
+          {
+            "id": "20765520-239d-4422-b70a-81c388548e91",
+            "name": "netcat",
+            "type": "tool",
+            "kind": "command",
+            "description": "用于在网络上读写 TCP/UDP 数据的命令行工具",
+            "updatedAt": "2026-12-01T12:03:39.469Z",
+            "args": "",
+            "script": "nc/nc.exe",
+            "useTemplates": true,
+            "templates": [
+              {
+                "id": "template-ee19db22-4833-4432-b208-420c7390da33",
+                "name": "监听反弹shell",
+                "rows": [
+                  {
+                    "name": "监听端口",
+                    "key": "-lvnp",
+                    "value": "8899",
+                    "type": "query",
+                    "join": "space",
+                    "customize": true
+                  }
+                ]
+              }
+            ],
+            "defaultTemplateId": "template-ee19db22-4833-4432-b208-420c7390da33"
+          },
+          {
+            "id": "c9af249f-7db2-4400-9ee9-58ff57268af1",
+            "name": "Python-dsstore",
+            "type": "tool",
+            "kind": "python",
+            "description": "Python-dsstore 库解析 .DS_Store 文件",
+            "updatedAt": "2026-12-02T12:36:41.016Z",
+            "args": "",
+            "script": "Python-dsstore/main.py",
+            "useTemplates": true,
+            "templates": [
+              {
+                "id": "template-f20bb687-eca4-430e-8a95-10a73c2cf5e5",
+                "name": "default",
+                "rows": [
+                  {
+                    "name": "文件路径",
+                    "key": "",
+                    "value": "",
+                    "type": "query",
+                    "join": "space",
+                    "customize": true
+                  }
+                ]
+              }
+            ],
+            "defaultTemplateId": "template-f20bb687-eca4-430e-8a95-10a73c2cf5e5"
+          },
+          {
+            "id": "df9a47b7-83d1-42a7-85a0-a55476df10f1",
+            "name": "gtfobins",
+            "type": "tool",
+            "kind": "web",
+            "description": "gtfobins 提权网页",
+            "updatedAt": "2026-12-07T09:35:21.880Z",
+            "url": "https://gtfobins.org/",
+            "useTemplates": true,
+            "templates": [
+              {
+                "id": "template-0dfa7fb7-702a-4806-8ca3-d4e6446764f0",
+                "name": "default",
+                "rows": [
+                  {
+                    "name": "固定",
+                    "key": "",
+                    "value": "/gtfobins",
+                    "type": "path",
+                    "join": "space",
+                    "customize": false
+                  },
+                  {
+                    "name": "提权命令",
+                    "key": "",
+                    "value": "/mysql",
+                    "type": "path",
+                    "join": "space",
+                    "customize": true
+                  }
+                ]
+              }
+            ],
+            "defaultTemplateId": "template-0dfa7fb7-702a-4806-8ca3-d4e6446764f0"
+          },
+          {
+            "id": "50d7d69f-ecdc-4ffb-8a4b-aaf8982282ba",
+            "name": "DiskGenius",
+            "type": "tool",
+            "kind": "shortcut",
+            "description": "DiskGenius 磁盘管理工具",
+            "updatedAt": "2026-12-07T09:53:32.033Z",
+            "args": "",
+            "script": "DiskGenius.exe"
+          }
+        ]
+      },
+      {
+        "id": "0afe057f-3e0c-4b55-b0c6-d13a43790982",
+        "name": "12331",
+        "type": "tool",
+        "kind": "command",
+        "description": "",
+        "updatedAt": "2026-12-02T04:33:16.114Z",
+        "args": "",
+        "useTemplates": false,
+        "templates": [],
+        "defaultTemplateId": ""
+      },
+      {
+        "id": "c940ef55-343d-4cb5-abcc-0093cf192da3",
+        "name": "代理抓包工具",
+        "type": "folder",
+        "expanded": true,
+        "children": [
+          {
+            "id": "f3bb9024-6b85-4c43-b3d7-489712a65664",
+            "name": "BurpSuite",
+            "type": "tool",
+            "kind": "java",
+            "description": "BurpSuite抓包工具",
+            "updatedAt": "2026-12-07T09:03:45.304Z",
+            "args": "-jar",
+            "script": "BurpSuite/BurpKeygenCN.jar",
+            "java": "java_25_win",
+            "useTemplates": false,
+            "templates": [],
+            "defaultTemplateId": ""
+          },
+          {
+            "id": "f009a8ba-bd37-4099-a9ba-ebf1534a34ea",
+            "name": "Proxifier",
+            "type": "tool",
+            "kind": "shortcut",
+            "description": "Proxifier 代理工具",
+            "updatedAt": "2026-12-07T09:56:29.558Z",
+            "args": "",
+            "script": "Proxifier/Proxifier.exe"
+          }
+        ]
+      }
+    ]
+  },
+  "settings": {
+    "python": "python3",
+    "java": "Java_8_win"
+  }
+}
